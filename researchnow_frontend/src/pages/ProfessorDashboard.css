@@ -1,0 +1,218 @@
+/* Container */
+.professor-dashboard-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  min-height: 100vh;
+  margin-top: 80px;
+}
+
+/* Left Profile Section */
+.professor-left .profile-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.explorebtn{
+  margin-top: 10px;
+  background-color: rgb(215, 116, 59);
+  color: white;
+  border-radius: 20px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+  border: none;
+}
+.explorebtn:hover {
+  background-color: rgb(179, 96, 45);
+}
+.profile-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.profile-card p {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.profile-card input,
+.profile-card textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+.profile-card textarea {
+  height: 80px;
+}
+
+
+.editbtn, .savebtn, .viewbtn {
+  padding: 8px 14px;
+  /* margin-top: 10px; */
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+  border: none;
+}
+
+.editbtn {
+  background: rgb(94, 100, 212);
+  color: rgb(255, 255, 255);
+}
+
+.savebtn {
+  background: rgb(94, 100, 212);
+  color: white;
+}
+
+.editbtn:hover { background-color: rgb(79, 84, 184);}
+.savebtn:hover { background-color: rgb(79, 84, 184);}
+
+/* Middle Projects Section */
+.professor-middle .projects-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* Project Card */
+.project-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #e6e6e6;
+}
+
+.project-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.viewbtn {
+  background: #4b5f75;
+  color: white;
+}
+
+.viewbtn:hover {
+  background: #3f5063;
+}
+
+/* Right Chat Section */
+.professor-right .chat-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+/* Student Row */
+.chat-student-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.chat-btn {
+  background: #ef6666;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 0.85rem;
+  transition: 0.2s;
+}
+
+.chat-btn:hover {
+  background: #c94c4c;
+}
+
+/* Chat Box */
+.chatbox {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.chat-messages {
+  height: 220px;
+  overflow-y: auto;
+  padding: 8px;
+  background: white;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+
+.chat-message {
+  margin-bottom: 8px;
+  padding: 6px;
+  border-radius: 4px;
+  background: #f1f1f1;
+}
+
+.chat-message.self {
+  text-align: right;
+  background: #d1ffe3;
+}
+
+.chat-input {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.chat-input button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+}
+
+.chat-input button:hover {
+  opacity: 0.85;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .professor-dashboard-container {
+    grid-template-columns: 1fr;
+  }
+}

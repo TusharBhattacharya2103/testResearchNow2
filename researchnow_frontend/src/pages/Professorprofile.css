@@ -1,0 +1,19 @@
+
+.professorprofile {
+    max-width: 600px;
+    margin-top: 15rem;
+    margin-left: 20rem;
+    padding: 2rem;
+    text-align: center;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(102, 26, 26, 0.1);
+}
+
+
+.professorprofile .profname {
+    font-size: 2rem !important;
+    color: #333 !important;
+    display: block !important;
+    visibility: visible !important;
+}
